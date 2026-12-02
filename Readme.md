@@ -134,4 +134,4 @@ Your checklist and acceptance criteria may overlap because they examine the same
 
 ## AI Transparency
 
-AI was used to help create portions of this file and to clean up its writing and formatting.
+AI was used to help me reformat my readme.md
